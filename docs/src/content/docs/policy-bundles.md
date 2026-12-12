@@ -8,6 +8,7 @@ description: Use a fix policy that was signed by a key you trust, and refuse tam
 ```
 
 `--policy-bundle` takes a file or https URL, replaces `--policy`, and is refused without a trusted Ed25519 public key.
+For an authenticated HTTPS endpoint, set `ZERO_POLICY_BUNDLE_TOKEN` in the environment to send an `Authorization: Bearer` header. Use the endpoint URL without credentials or a token in the path.
 
 ## Keys
 
